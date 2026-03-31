@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Проверка кода/Проверка кода.vcxproj" Id="cdfa242e-8306-4c91-8677-8348acb04bf7" />
+</Solution>
